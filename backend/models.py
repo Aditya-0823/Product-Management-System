@@ -8,6 +8,16 @@ class Product(BaseModel):
     price : float
     quantity : int
 
+class UserRegister(BaseModel):
+    username: str
+    email: str
+    password: str
+
+
+class UserLogin(BaseModel):
+    email: str
+    password: str
+
 
     # def __init__(self, id : int ,name :str, disc:str,price:float,quantity:int):
     #     self.id = id
